@@ -74,6 +74,7 @@ Aiming to list all the search engines on the World Wide Web
 
 - Epic Search; went paid-only as of June 2021
 - Petal; for Russian users only
+- [go.mail.ru](https://go.mail.ru/): Russian; Yandex-based since 2022, and between 2013 and 2022 they used their own search engine
 
 ### Mojeek
 
@@ -139,7 +140,6 @@ Aiming to list all the search engines on the World Wide Web
 - Baidu; Chinese. Very large index; it’s a major engine alongside GBY. Offers webmaster tools for site submission.
 - [Cốc Cốc](https://coccoc.com/search): Vietnamese
 - [Daum](https://www.daum.net/); Korean. Also unsure about this one’s independence.
-- [go.mail.ru](https://go.mail.ru/): Russian
 - [LetSearch.ru](https://letsearch.ru/): Russian. [Allows URL submission](https://letsearch.ru/bots)
 - [Naver](https://search.naver.com/); Korean. Allows submitting sitemaps and feeds.
 - Qihoo 360; Chinese. I’m not sure how independent this one is.
