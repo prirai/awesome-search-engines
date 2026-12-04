@@ -15,7 +15,6 @@ Aiming to list all the search engines on the World Wide Web
 - [https://indieweb-search.jamesg.blog/](https://indieweb-search.jamesg.blog/); Search IndieWeb websites, perhaps down?
 - [Right Dao](https://rightdao.com/); For the past few months, its index seems to have focused more on large, established sites rather than smaller, independent ones.
 - [SeSe Engine](https://sese.yyj.moe/); Chinese engine, index seems to have a large-enough proportion of English content to fit here. [SeSe back-end Python code](https://github.com/RimoChan/sese-engine) and [the SeSe-ui Vue-based front-end](https://github.com/YunYouJun/sese-engine-ui).
-- [Stract](https://trystract.com/); Stract supports advanced ranking customization by allowing users to import “optics” files, like a better version of Brave’s “goggles” feature, [open-source, AGPL-3.0 license](https://github.com/StractOrg/stract)
 - [Yep](https://yep.com/); Excellent for less precise searches and discovery of “related sites”, especially with its index of _hundreds of billions of pages._ It’s far worse at finding very specific information or recent events for now, but it will probably improve.
   
 ### Smaller indexes, hit-and-miss
@@ -191,6 +190,7 @@ Focuses on smaller independent sites that capture the spirit of the “early” 
 - [Parsijoo](https://www.parsijoo.ir/); Persian search engine.
 - [Petal Search](https://web.archive.org/web/20230118225122/https://www.petalsearch.com/); Powered by Huawei, surprisingly good results but privacy concerns, jurisdiction limited, inaccessible as of June 2023.
 - [Siik](https://web.archive.org/web/20221002041725/https://siik.co/); Site lacking, searches tend to be somewhat relevant, but the index seemed too small for more specific queries.
+- [Stract](https://trystract.com/); Stract supported advanced ranking customization by allowing users to import “optics” files, like a better version of Brave’s “goggles” feature, [open-source, AGPL-3.0 license](https://github.com/StractOrg/stract)
 - [wbsrch](https://xangis.com/the-wbsrch-experiment/); In addition to its generalist search, it also had many other utilities related to domain name statistics.
 - tuxdex.com
 - websearchengine.org
