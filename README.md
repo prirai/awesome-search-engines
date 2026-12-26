@@ -13,6 +13,7 @@ Aiming to list all the search engines on the World Wide Web
 - [Alexandria](https://www.alexandria.org/); A pretty new “non-profit, ad free” engine, with [freely-licensed code](https://github.com/alexandria-org/alexandria).
 - [greppr](https://greppr.org/); Over 3 million pages indexed. It’s surprisingly good at finding interesting new results for broad short-tail queries, if you’re willing to scroll far enough down the page. It appears to be good at finding recent pages.
 - [https://indieweb-search.jamesg.blog/](https://indieweb-search.jamesg.blog/); Search IndieWeb websites, perhaps down?
+- [Purili](https://puri.li/); Independent web crawler and full-text index, with a free JSON search API. [Index statistics](https://puri.li/stats).
 - [Right Dao](https://rightdao.com/); For the past few months, its index seems to have focused more on large, established sites rather than smaller, independent ones.
 - [Sabeedo](https://sabeedo.com/); Human curated index, every site read and approved by a moderator before it can be searched, and no AI generated content in the results. Strongest in Portuguese, also available in Spanish and English.
 - [SeSe Engine](https://sese.yyj.moe/); Chinese engine, index seems to have a large-enough proportion of English content to fit here. [SeSe back-end Python code](https://github.com/RimoChan/sese-engine) and [the SeSe-ui Vue-based front-end](https://github.com/YunYouJun/sese-engine-ui).
