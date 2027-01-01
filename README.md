@@ -134,6 +134,7 @@ Aiming to list all the search engines on the World Wide Web
 - [Lixia Labs Search](https://search.lixialabs.com/); A new engine that focuses on indexing technical websites and blogs, with a minimal JavaScript-free front-end.
 - [searchcode](https://searchcode.com/) - A code-search engine by the developer of Bonzamate. Searches a hand-picked list of code forges for source code, supporting many search operators.
 - [Semantic Scholar](https://www.semanticscholar.org/); A search engine by the Allen Institute for AI focused on academic PDFs, with a couple hundred million papers indexed.
+- [MiaoSou 秒搜](https://miao6bot.cc/); Chinese Telegram channel, group, and video search engine with login-free web search and the Telegram bot [@miao6bot](https://t.me/miao6bot?start=seo). Indexes 36M+ public posts, 12.6M+ videos, and 138K+ channels and groups.
 - Quor; Seems to mainly index large news sites, Down as of June 2021, www dot quor dot com.
 
 ## Non-English
